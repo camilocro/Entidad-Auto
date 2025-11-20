@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tec Web Entidad")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cae33711de186fc111dbaf116d12ca42df9a9d7c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tec Web Entidad")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tec Web Entidad")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
