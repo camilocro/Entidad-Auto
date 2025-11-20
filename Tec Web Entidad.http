@@ -1,0 +1,6 @@
+@Tec_Web_Entidad_HostAddress = http://localhost:5030
+
+GET {{Tec_Web_Entidad_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
